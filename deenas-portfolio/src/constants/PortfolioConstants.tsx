@@ -220,6 +220,38 @@ export const Experience = [
 
 export const ProjectInfo = [
 	{
+		title: "Auto-stitching Photo Mosaics",
+		description:
+			"I re-implemented the \"Multi-Image Matching using Multi-Scale Oriented Patches\" paper and used it to automatically stitch together images into panoramas. As part of this project, I built algorithms to automatically detect corners in images, extract feature descriptors, find corresponding points between different images using Lowe's ratio test and adaptive non-maximal suppression, recover homographies between two images (how to transform the points in one image to map onto corresponding points in another image), make my homography estimates more robust with the RANSAC algorithm, and blend multiple images into a mosaic. Lastly, I applied my auto-stitching algorithm to create photo mosaics of what I see at Berkeley :)",
+		link: "https://deenasun.github.io/cs180/proj4",
+		image: "/autostitch_campus_mosaic.jpg",
+		github: "https://github.com/deenasun/cs180",
+	},
+	{
+		title: "Diffusion Models, Image Editing, and Visual Anagrams",
+		description:
+			"A deep dive into how flow models work, how they are trained, and how to use them for creative applications such as image-to-image editing, denosing drawings, text-guided editing, visual anagrams (images that look like different things when viewed right-side-up vs. upside-down), and hybrid images.",
+		link: "https://deenasun.github.io/cs180/proj3",
+		image: "/flow_model_cat_dragon.jpg",
+		github: "https://github.com/deenasun/cs180",
+	},
+	{
+		title: "Implementing Photography Filters From Scratch & Multi-resolution Blending",
+		description:
+			"In this project, I implemented convolutions, edge detectors, image filters, hybrid visuals (images that look like one thing when seen up close but another thing when seen from far away), and multi-resolution blending from scratch.",
+		link: "https://deenasun.github.io/cs180/proj2",
+		image: "/multires_jurassic_nugget.jpg",
+		github: "https://github.com/deenasun/cs180",
+	},
+	{
+		title: "Colorizing the Prokudin-Gorskii Photo Collection",
+		description:
+			"I colorized photographs taken by Prokudin-Gorskii of the Russian Empire in the early 20th century by implementing an automatic image alignment pipeline. My pipeline uses image pyramids to align red, green, and blue plates into a single image to bring to life colors from over a century ago!",
+		link: "https://deenasun.github.io/cs180/proj1",
+		image: "/colorized_prokudin_gorskii.jpg",
+		github: "https://github.com/deenasun/cs180",
+	},
+	{
 		title: "AI-SL",
 		description:
 			"For the 2025 Berkeley AI Hackathon, I built a web app and Chrome extension that turns natural language English into custom ASL animations with my friends. We used an LLM (Claude 3.5 Sonnet) to convert English into ASL gloss, encoded the ASL tokens for similarity lookup in a vector database, then used MediaPipe to turn clips of humans signing ASL into a continuous video with a customized bear avatar. You can try out the backend API of our app on HuggingFace!",

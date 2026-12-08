@@ -30,7 +30,7 @@ export default function About() {
 				<Card content={intro}>
 					<p>
 						I&apos;m passionate about AI interpretability, world models,
-						and the connection between AI, human psychology, and neuroscience.
+						and the intersection of AI, human psychology, and neuroscience.
 					</p>
 					<p>
 						In my free time, I like to explore new hobbies (most recently, billiards and poker),
